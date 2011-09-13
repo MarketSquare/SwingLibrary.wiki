@@ -1,0 +1,30 @@
+SwingLibrary Demo
+
+This simple demo shows how to do some basic operations with SwingLibrary. The
+test application in this demo is purposefully simplistic. The test application
+source code can be found here__.
+
+__ https://github.com/robotframework/SwingLibrary/blob/master/src/main/java/org/robotframework/swing/testapp/examplesut/TodoListApplication.java
+
+Prerequisites
+-------------
+
+ * Install `Robot Framework`__ and Jython__
+ * Download__ and extract the demo.
+
+__ http://code.google.com/p/robotframework/wiki/Installation
+__ http://code.google.com/p/robotframework/wiki/Installation#Jython_installation
+__ https://github.com/robotframework/SwingLibrary/archives/master
+
+
+Run from the command line
+-------------------------
+
+To start the application for manual exploration, run::
+
+    run_demo.py startapp
+
+To run the example Robot Framework tests, run::
+
+    run_demo.py example.txt
+
