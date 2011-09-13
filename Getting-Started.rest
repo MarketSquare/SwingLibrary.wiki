@@ -1,0 +1,63 @@
+Getting Started
+===============
+
+SwingLibrary is a Swing GUI testing library for Robot Test Automation Framework.
+
+SwingLibrary uses jemmy as it's internal driver.
+
+
+Taking Library Into Use
+-----------------------
+
+To use the SwingLibrary, the jar needs to be included in the class path.
+
+To take the library into use in the test suite, simply specify it in the settings table. E.g.
+
+========= =============
+Setting    Value
+========= =============
+Library    SwingLibrary
+========= =============
+
+
+Locating Components
+-------------------
+
+In order to interact with the Swing Gui components, first a desired context
+must be selected by using for example Select Window or Select Dialog keyword.
+After that the Swing components can be located in the selected context using a
+desired keyword with an identifier.
+
+Identifier can be:
+
+* The logical name of the component given by the developer (preferred option)
+* The index of the component in it's own category. E.g. the 3rd button in the
+  context. (As usual in this trade, the component indexing starts from the 0
+  which is the index of the first component)
+* Title, label or text of the window or dialog
+
+Examples::
+
+    Test Add Todo Item
+        Select Window  Todo List
+        Insert Into Text Field  description buy milk
+        Push Button  Add
+        Select From List  todolist  0
+        ${item}=  Get Selected Value From List  todolist
+        Should Be Equal  ${item}  buy milk
+
+The previous test:
+
+#. Selects a window titled "Todo List"
+#. Inserts text "buy milk" into text field with logical name "Todo Item"
+#. Pushes a button with logical name "Add" given by the developer
+#. Selects the first item (index 0) of the list logical name "todolist"
+#. Gets the value of the selected item
+#. Compares the value with the expected value "buy milk"
+
+There are a couple of ways to find out what components there are in a given
+context. Keyword `List Components in Context` can be used in a Robot test as a
+debugging tool. It is also possible to use an external tool such as JSpy__
+to inspect the component hierarchy of a Swing application.
+
+__ http://code.google.com/p/robotframework-javatools/wiki/JSpy
