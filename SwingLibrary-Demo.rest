@@ -1,4 +1,5 @@
 SwingLibrary Demo
+=================
 
 This simple demo shows how to do some basic operations with SwingLibrary. The
 test application in this demo is purposefully simplistic. The test application
