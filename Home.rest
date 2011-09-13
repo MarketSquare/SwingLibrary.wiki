@@ -8,7 +8,7 @@ __ http://java.net/projects/jemmy
 
 Following Wiki pages contain helpful information:
 
-  * Getting Started describes the setup and basic steps necessary to start using the library.
-  * SwingLibrary Demo contains a simple test application and an example test case that can be tweaked to get familiar with the library.
-  * Library  contains list of all keywords offered by SwingLibrary
-  * Extending SwingLibrary describes how to extend SwingLibrary, for example to add support for custom components.
+  * [[Getting Started]] describes the setup and basic steps necessary to start using the library.
+  * [[SwingLibrary Demo]] contains a simple test application and an example test case that can be tweaked to get familiar with the library.
+  * [[Library Documentation]] contains list of all keywords offered by SwingLibrary
+  * [[Extending SwingLibrary]] describes how to extend SwingLibrary, for example to add support for custom components.
