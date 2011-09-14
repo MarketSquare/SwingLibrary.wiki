@@ -55,9 +55,41 @@ The previous test:
 #. Gets the value of the selected item
 #. Compares the value with the expected value "buy milk"
 
+
+Tools to help component discovery
+---------------------------------
+
 There are a couple of ways to find out what components there are in a given
 context. Keyword `List Components in Context` can be used in a Robot test as a
 debugging tool. It is also possible to use an external tool such as JSpy__
 to inspect the component hierarchy of a Swing application.
 
 __ http://code.google.com/p/robotframework-javatools/wiki/JSpy
+
+Swing Explorer
+''''''''''''''
+
+`Swing Explorer`_ is a tool for Swing developers intended for visual
+exploring of a Swing-based application internals.
+
+
+Download the `Swing Explorer`_ and start your SUT using its Launcher (with the
+`swexpl.jar` also in the class path)::
+
+    java -cp swexpl.jar org.swingexplorer.Launcher <The SUTs Main Class>
+
+.. _Swing Explorer: http://www.swingexplorer.com/
+
+For a quick trial, download and extract the [[SwingLibrary Demo]] and the
+`swexpl.jar.`__ Copy the `swexpl.jar` to the demo's lib directory and
+execute::
+
+    java -cp lib/swexpl.jar:lib/registration-0.1.jar org.swingexplorer.Launcher org.robotframework.registration.Main
+
+__ http://www.swingexplorer.com/?page=download
+
+The Registration demo application and the Swing Explorer windows should appear
+and the exploring of Swing application can be started.
+
+For more information, refer to the Swing Explorer documentation.
+
