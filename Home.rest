@@ -3,7 +3,7 @@ SwingLibrary
 
 SwingLibrary is a `Robot Framework`__ test library for testing Java Swing applications. It uses Jemmy__ as a driver to manipulate the Swing components.
 
-__ http://www.robotframework.org
+__ http://robotframework.org
 __ http://java.net/projects/jemmy
 
 Following Wiki pages contain helpful information:
