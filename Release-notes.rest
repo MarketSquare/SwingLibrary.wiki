@@ -14,6 +14,8 @@ This is the first release made while the project is hosted in GitHub and issues 
 
 SwingLibrary 1.2 is released on Thursday, 15th September.
 
+All fixes and enhancements in 1.2:
+
 ============== ============= ======== =========
  ID            Type          Impact   Summary
 ============== ============= ======== =========
