@@ -1,15 +1,15 @@
 Getting Started
 ===============
 
-SwingLibrary is a Swing GUI testing library for Robot Test Automation Framework.
+SwingLibrary is a Swing GUI testing library for `Robot Framework`__.
 
-SwingLibrary uses jemmy as it's internal driver.
+SwingLibrary uses a Netbeans tool called Jemmy__ as it's internal driver.
 
+__ http://robotframework.org
+__ http://jemmy.java.net/
 
 Taking Library Into Use
 -----------------------
-
-To use the SwingLibrary, the jar needs to be included in the class path.
 
 To take the library into use in the test suite, simply specify it in the settings table. E.g.
 
@@ -19,6 +19,16 @@ Setting    Value
 Library    SwingLibrary
 ========= =============
 
+The `SwingLibrary.jar` needs to be in the class path during execution. You can get the jar either from the `download page`__, or as a Maven dependency::
+  
+    <dependency>
+      <groupId>org.robotframework</groupId>
+      <artifactId>swinglibrary</artifactId>
+      <version>1.3</version>
+    </dependency>
+
+
+__ https://github.com/robotframework/SwingLibrary/downloads
 
 Locating Components
 -------------------
