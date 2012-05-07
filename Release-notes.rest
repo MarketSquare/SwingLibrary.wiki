@@ -1,16 +1,60 @@
+=============
 Release Notes
 =============
 
-The release is available from the `download page`__ or through Maven central repository.
+.. contents::
+  :local:
+  :depth: 1
+
+The distributions are available from the `download page`__ or through the Maven central repository.
 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
+
+SwingLibrary 1.3
+================
+
+SwingLibrary 1.3 adds workarounds for a number of Jemmy bugs and also adds
+some new keywords. Note that some of the closed issues refer still to the
+old Google Code issue tracker.
+
+
+All fixes and enhancements in 1.2:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 12`_  Medium   Right Click on Component
+`Issue 10`_  Medium   Pass some "JVM arguments" before using KW Launch Application
+`Issue 9`_   Medium   Select Window or Select Dialog KW only works with the Title property
+`Issue 192`_ Medium   "Select From List" keyword fails in the presence of a horizontal scroll bar
+`Issue 196`_ Medium   Dialogs spawned by closed frame cannot be accessed
+`Issue 197`_ Medium   "Type Into Table Cell" keyword holds down Enter key forever
+`Issue 199`_ Medium   "Close Internal Frame" keyword sometimes maximizes it instead
+`Issue 202`_ Medium   log4j errors written on standard error
+`Issue 193`_ Medium   Close window should close the window for real
+`Issue 198`_ Medium   Support other actions on internal frames
+============ ======== ===========================================================================
+
+.. _Issue 12: https://github.com/robotframework/SwingLibrary/issues/12
+.. _Issue 10: https://github.com/robotframework/SwingLibrary/issues/10
+.. _Issue 9: https://github.com/robotframework/SwingLibrary/issues/9
+.. _Issue 192: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=192
+.. _Issue 196: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=196
+.. _Issue 197: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=197
+.. _Issue 199: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=199
+.. _Issue 202: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=202
+.. _Issue 193: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=193
+.. _Issue 198: http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=198
+
+Altogether 10 issues.
+
 SwingLibrary 1.2
-----------------
+================
 
 SwingLibrary 1.2 improves documentation, adds a couple of small enhancements and greatly improves the stability of tests when run with virtual display.
 
-This is the first release made while the project is hosted in GitHub and issues link to original issues in the Google Code tracker. 
+This is the first release made while the project is hosted in GitHub and issues link to original issues in the Google Code tracker.
 
 SwingLibrary 1.2 is released on Thursday, 15th September.
 
@@ -32,3 +76,5 @@ __ http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=194
 
 
 Altogether 4 issues.
+
+
