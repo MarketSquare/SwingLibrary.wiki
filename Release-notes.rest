@@ -10,12 +10,29 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
+SwingLibrary 1.4.1
+==================
+
+SwingLibrary 1.4.1 fixes a critical bug in the distribution package for SwingLibrary 1.4.
+
+
+All fixes and enhancements in 1.4.1:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 17`_  Medium   1.4 distribution package is broken
+============ ======== ===========================================================================
+
+.. _Issue 17: https://github.com/robotframework/SwingLibrary/issues/17
+
+Altogether 1 issue.
+
+
 SwingLibrary 1.4
 ================
 
-SwingLibrary 1.4 gets rid of a lot of dependencies, including Spring and Commons Logging. This
-is also the first version that is available from Maven Central.
-
+SwingLibrary 1.4 gets rid of a lot of dependencies, including Spring and Commons Logging.
 
 All fixes and enhancements in 1.4:
 
