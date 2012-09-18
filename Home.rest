@@ -14,4 +14,4 @@ Following Wiki pages contain helpful information:
   * [[Extending SwingLibrary]] describes how to extend SwingLibrary, for example to add support for custom components.
   * [[Release Notes]]
 
-__ http://cloud.github.com/downloads/robotframework/SwingLibrary/SwingLibrary-1.4.html
+__ http://cloud.github.com/downloads/robotframework/SwingLibrary/SwingLibrary-1.4.1.html
