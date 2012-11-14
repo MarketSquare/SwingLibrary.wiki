@@ -10,6 +10,31 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
+SwingLibrary 1.5.0
+==================
+
+SwingLibrary 1.5.0 changes the "Select context" keyword to check that the new context is valid.
+The old behavior allowed using "Select context" for focusing to any component, even if that component
+was not a valid context. This is possibly backwards incompatible change, but fixing this should be as easy as changing the offending "Select context" calls to "Focus to component". The new maven distribution is also much smaller.
+
+
+All fixes and enhancements in 1.5.0:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 22`_  Medium   Select context should check that selected component is valid context
+`Issue 21`_  Medium   Fix jarjar dependency
+`Issue 18`_  Medium   Distribute in maven a version of library without the dependencies
+============ ======== ===========================================================================
+
+.. _Issue 22: https://github.com/robotframework/SwingLibrary/issues/22
+.. _Issue 21: https://github.com/robotframework/SwingLibrary/issues/21
+.. _Issue 18: https://github.com/robotframework/SwingLibrary/issues/18
+
+Altogether 3 issues.
+
+
 SwingLibrary 1.4.1
 ==================
 
