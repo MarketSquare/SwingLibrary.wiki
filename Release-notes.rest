@@ -10,6 +10,26 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
+SwingLibrary 1.5.1
+==================
+
+SwingLibrary 1.5.1 fixes a critical bug that prevented library from working if it was in a path with spaces. It also adds keywords to check if component is visible on page and to scroll a component into view.
+
+
+All fixes and enhancements in 1.5.1:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 25`_  Critical SwingLibrary does not work from a path with spaces in it
+`Issue 23`_  Medium   Support scrolling
+============ ======== ===========================================================================
+
+.. _Issue 25: https://github.com/robotframework/SwingLibrary/issues/22
+.. _Issue 23: https://github.com/robotframework/SwingLibrary/issues/23
+
+Altogether 2 issues.
+
 SwingLibrary 1.5.0
 ==================
 
@@ -137,5 +157,4 @@ __ http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=194
 
 
 Altogether 4 issues.
-
 
