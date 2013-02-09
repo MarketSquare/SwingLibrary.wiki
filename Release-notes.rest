@@ -10,6 +10,29 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ https://github.com/robotframework/SwingLibrary/downloads
 
+SwingLibrary 1.5.3
+==================
+
+SwingLibrary 1.5.3 adds new keywords to  retrieve menu items from popup menu, to list internal frames, and to list open windows. List Components in Context can now also return the formatted version of the component list.
+
+All fixes and enhancements in 1.5.3:
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 28`_  Medium   Keyword for retrieving menu items from popup menu
+`Issue 29`_  Medium   Keyword that returns a list of all Internal Frames opened
+`Issue 31`_  Medium   Enhance KW ListComponentsInContext to return values as printed in console
+`Issue 32`_  Medium   List open windows
+============ ======== ===========================================================================
+
+.. _Issue 28: https://github.com/robotframework/SwingLibrary/issues/28
+.. _Issue 29: https://github.com/robotframework/SwingLibrary/issues/29
+.. _Issue 31: https://github.com/robotframework/SwingLibrary/issues/31
+.. _Issue 32: https://github.com/robotframework/SwingLibrary/issues/32
+
+Altogether 4 issues.
+
 SwingLibrary 1.5.2
 ==================
 
