@@ -28,7 +28,7 @@ The `SwingLibrary.jar` needs to be in the class path during execution. You can g
     </dependency>
 
 
-__ https://github.com/robotframework/SwingLibrary/downloads
+__ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
 Locating Components
 -------------------
@@ -102,4 +102,3 @@ The Registration demo application and the Swing Explorer windows should appear
 and the exploring of Swing application can be started.
 
 For more information, refer to the Swing Explorer documentation.
-
