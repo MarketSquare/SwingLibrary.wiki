@@ -10,17 +10,19 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
-SwingLibrary 1.5.4
+SwingLibrary 1.6.0
 ==================
 
-Keywords for getting all table values and values from a given row.
+SwingLibrary 1.6.0 uses the new Javalib Core and now supports optional and default arguments. Keywords have been changed to use these new argument options, but changes should be backwards compatible. 1.6.0 also includes keywords for getting all table values and values from a given row.
 
 ============ ======== ===========================================================================
      ID      Priority                                 Summary
 ============ ======== ===========================================================================
+`Issue 35`_  Medium   Update keyword api to use optional and default arguments
 `Issue 33`_  Medium   Add new keywords Get Table Row Values and Get Table Values
 ============ ======== ===========================================================================
 
+.. _Issue 35: https://github.com/robotframework/SwingLibrary/issues/33
 .. _Issue 33: https://github.com/robotframework/SwingLibrary/issues/33
 
 SwingLibrary 1.5.3
