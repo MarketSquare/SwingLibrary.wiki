@@ -10,6 +10,19 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.5.4
+==================
+
+Keywords for getting all table values and values from a given row.
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 33`_  Medium   Add new keywords Get Table Row Values and Get Table Values
+============ ======== ===========================================================================
+
+.. _Issue 33: https://github.com/robotframework/SwingLibrary/issues/33
+
 SwingLibrary 1.5.3
 ==================
 
