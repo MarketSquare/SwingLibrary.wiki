@@ -24,7 +24,7 @@ The `SwingLibrary.jar` needs to be in the class path during execution. You can g
     <dependency>
       <groupId>org.robotframework</groupId>
       <artifactId>swinglibrary</artifactId>
-      <version>1.3</version>
+      <version>1.6</version>
     </dependency>
 
 
