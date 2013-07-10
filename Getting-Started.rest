@@ -50,7 +50,7 @@ Examples::
 
     Test Add Todo Item
         Select Window  Todo List
-        Insert Into Text Field  description buy milk
+        Insert Into Text Field  Todo Item  buy milk
         Push Button  Add
         Select From List  todolist  0
         ${item}=  Get Selected Value From List  todolist
