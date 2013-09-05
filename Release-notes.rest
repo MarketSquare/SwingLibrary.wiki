@@ -10,6 +10,19 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.7.0
+==================
+
+SwingLibrary 1.7.0 allows accessing AWT text components.
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 48`_  Medium   Possibility to choose and edit awt text components
+============ ======== ===========================================================================
+
+.. _Issue 48: https://github.com/robotframework/SwingLibrary/issues/48
+
 SwingLibrary 1.6.0
 ==================
 
