@@ -84,21 +84,20 @@ exploring of a Swing-based application internals.
 
 
 Download the `Swing Explorer`_ and start your SUT using its Launcher (with the
-`swexpl.jar` also in the class path)::
+`swexpl.jar` and `swag.jar` also in the class path)::
 
-    java -cp swexpl.jar org.swingexplorer.Launcher <The SUTs Main Class>
+    java -cp swexpl.jar:swag.jar org.swingexplorer.Launcher <The SUTs Main Class>
 
 .. _Swing Explorer: http://www.swingexplorer.com/
 
-For a quick trial, download and extract the [[SwingLibrary Demo]] and the
-`swexpl.jar.`__ Copy the `swexpl.jar` to the demo's lib directory and
-execute::
+For a quick trial, you can try testing the demo application that comes with swing library. Download the latest `swinglibrary-x.x.jar`__, `swexpl.jar`__, and `swag.jar`__. Copy the jars to the same directory and execute (replacing the swing library version number with yours)::
 
-    java -cp lib/swexpl.jar:lib/registration-0.1.jar org.swingexplorer.Launcher org.robotframework.registration.Main
+    java -cp swexpl.jar:swag.jar:swinglibrary-1.7.0 org.swingexplorer.Launcher org.robotframework.swing.testapp.examplesut.TodoListApplication
 
+__ http://code.google.com/p/robotframework-swinglibrary/downloads/list
+__ http://www.swingexplorer.com/?page=download
 __ http://www.swingexplorer.com/?page=download
 
-The Registration demo application and the Swing Explorer windows should appear
-and the exploring of Swing application can be started.
+The demo application and the Swing Explorer windows should appear and the exploring of Swing application can be started.
 
 For more information, refer to the Swing Explorer documentation.
