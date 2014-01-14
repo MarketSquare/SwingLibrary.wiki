@@ -10,6 +10,23 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.8.0
+==================
+
+SwingLibrary 1.8.0 adds the possibility to change the `Jemmy dispatching model`__ and also now the Jemmy outputs are added to Robot logs on DEBUG log level. 
+
+__ https://jemmy.java.net/tutorial.html#robot
+
+============ ======== ===========================================================================
+     ID      Priority                                 Summary
+============ ======== ===========================================================================
+`Issue 14`_  Medium   Configure underlying jemmy dispatch mode
+`Issue 49`_  Medium   Add Jemmy logs on Robot log
+============ ======== ===========================================================================
+
+.. _Issue 14: https://github.com/robotframework/SwingLibrary/issues/14
+.. _Issue 49: https://github.com/robotframework/SwingLibrary/issues/49
+
 SwingLibrary 1.7.0
 ==================
 
