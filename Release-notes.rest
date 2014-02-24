@@ -17,12 +17,12 @@ SwingLibrary 1.9.0 fixes a bug with waiting for idle event queue on an applicati
 generates continuosly new events. This release also makes it again possible to run 
 SwingLibrary with Java 1.5. 
 
-============ ======== ===========================================================================
-     ID      Priority                                 Summary
-============ ======== ===========================================================================
-`Issue 51`_  Medium   Support for Java 1.5
-`Issue 52`_  Medium   Continuous updates to event queue can hang the library
-============ ======== ===========================================================================
+=========== ======== ===========================================================================
+     ID     Priority                                 Summary
+=========== ======== ===========================================================================
+`Issue 51`_ Medium   Support for Java 1.5
+`Issue 52`_ Medium   Continuous updates to event queue can hang the library
+=========== ======== ===========================================================================
 
 .. _Issue 51: https://github.com/robotframework/SwingLibrary/issues/51
 .. _Issue 52: https://github.com/robotframework/SwingLibrary/issues/52
