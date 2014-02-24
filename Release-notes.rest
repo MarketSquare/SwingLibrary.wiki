@@ -13,7 +13,9 @@ __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 SwingLibrary 1.9.0
 ==================
 
-SwingLibrary 1.9.0 fixes a bug with waiting for idle event queue on an application that generates continuosly new events. This release also makes it again possible to run SwingLibrary with Java 1.5. 
+SwingLibrary 1.9.0 fixes a bug with waiting for idle event queue on an application that 
+generates continuosly new events. This release also makes it again possible to run 
+SwingLibrary with Java 1.5. 
 
 ============ ======== ===========================================================================
      ID      Priority                                 Summary
@@ -258,6 +260,5 @@ __ http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=191
 __ http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=186
 __ http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=200
 __ http://code.google.com/p/robotframework-swinglibrary/issues/detail?id=194
-
 
 Altogether 4 issues.
