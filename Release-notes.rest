@@ -24,7 +24,7 @@ SwingLibrary 1.9.0 fixes a bug with waiting for idle event queue on an applicati
 ============ ======== ===========================================================================
 
 .. _Issue 51: https://github.com/robotframework/SwingLibrary/issues/51
-.. _Issue 52: https://github.com/robotframework/SwingLibrary/issues/49
+.. _Issue 52: https://github.com/robotframework/SwingLibrary/issues/52
 
 SwingLibrary 1.8.0
 ==================
