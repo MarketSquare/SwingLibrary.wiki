@@ -20,7 +20,7 @@ SwingLibrary with Java 1.5.
 =========== ======== ===========================================================================
      ID     Priority                                 Summary
 =========== ======== ===========================================================================
-`Issue 51`_ Medium   Support for Java 1.5
+`Issue 51`_ Medium   Improved support for Java 1.5
 `Issue 52`_ Medium   Continuous updates to event queue can hang the library
 =========== ======== ===========================================================================
 
