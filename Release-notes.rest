@@ -10,6 +10,19 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.9.2
+==================
+
+This version fixes ClassCast exception from custom Boolean Table Cell Renderer.
+
+=========== ======== =====================================================================================
+     ID     Priority                                 Summary
+=========== ======== =====================================================================================
+`Issue 59`_ Medium   ClassCastException from Get Table Cell Value when application renders Boolean to text
+=========== ======== =====================================================================================
+
+.. _Issue 59: https://github.com/robotframework/SwingLibrary/issues/59
+
 SwingLibrary 1.9.1
 ==================
 
