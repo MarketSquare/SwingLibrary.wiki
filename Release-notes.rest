@@ -10,6 +10,24 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+
+SwingLibrary 1.9.3
+==================
+
+SwingLibrary 1.9.3 adds option to call custom methods from component, and fixes a couple of bugs.
+
+=========== ======== =====================================================================================
+     ID     Priority                                 Summary
+=========== ======== =====================================================================================
+`Issue 65`_ Medium   add keywords to call methods from custom components
+`Issue 66`_ Medium   for action don't click combobox if list is already visible
+`Issue 67`_ Medium   Run keyword in separate thread fails with varargs
+=========== ======== =====================================================================================
+
+.. _Issue 65: https://github.com/robotframework/SwingLibrary/issues/65
+.. _Issue 66: https://github.com/robotframework/SwingLibrary/issues/66
+.. _Issue 67: https://github.com/robotframework/SwingLibrary/issues/67
+
 SwingLibrary 1.9.2
 ==================
 
