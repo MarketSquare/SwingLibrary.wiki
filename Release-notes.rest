@@ -11,6 +11,22 @@ The distributions are available from the `download page`__ or through the Maven 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
 
+SwingLibrary 1.9.4
+==================
+
+SwingLibrary 1.9.4 adds possibility to use tooltip text as identifier and also adds parameter `source` to some
+table related keywords, which allows to override how text is retrieved from table cells.
+
+=========== ======== =====================================================================================
+     ID     Priority                                 Summary
+=========== ======== =====================================================================================
+`Issue 57`_ Medium   Using Tooltiptext as identifier for identifying TextField
+`Issue 71`_ Medium   add optional parameter `source` to Get Table Cell Value Keyword
+=========== ======== =====================================================================================
+
+.. _Issue 57: https://github.com/robotframework/SwingLibrary/issues/57
+.. _Issue 71: https://github.com/robotframework/SwingLibrary/pull/71
+
 SwingLibrary 1.9.3
 ==================
 
