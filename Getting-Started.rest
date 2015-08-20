@@ -92,7 +92,7 @@ Download the `Swing Explorer`_ and start your SUT using its Launcher (with the
 
 For a quick trial, you can try testing the demo application that comes with swing library. Download the latest `swinglibrary-x.x.jar`__, `swexpl.jar`__, and `swag.jar`__. Copy the jars to the same directory and execute (replacing the swing library version number with yours)::
 
-    java -cp swexpl.jar:swag.jar:swinglibrary-1.7.0 org.swingexplorer.Launcher org.robotframework.swing.testapp.examplesut.TodoListApplication
+    java -cp swexpl.jar:swag.jar:swinglibrary-1.9.4 org.swingexplorer.Launcher org.robotframework.swing.testapp.examplesut.TodoListApplication
 
 __ https://github.com/robotframework/SwingLibrary/releases
 __ https://github.com/robotframework/swingexplorer/releases/tag/1.6.0
