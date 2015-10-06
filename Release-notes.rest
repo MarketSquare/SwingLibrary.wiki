@@ -10,6 +10,10 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.9.5
+==================
+
+SwingLibrary 1.9.5 updates some dependencies, most importantly Abbot version to 1.4.0.
 
 SwingLibrary 1.9.4
 ==================
