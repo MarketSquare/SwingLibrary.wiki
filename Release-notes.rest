@@ -10,6 +10,11 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.9.6
+==================
+
+SwingLibrary 1.9.6 adds possibility to set Jemmy timeouts to sub-second values.
+
 SwingLibrary 1.9.5
 ==================
 
