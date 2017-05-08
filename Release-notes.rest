@@ -10,6 +10,21 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.9.7
+==================
+
+SwingLibrary 1.9.7 adds a new keyword `Get Node Items From Tree Popup Menu` and fixes missing Abbot dependency.
+
+=========== ======== =====================================================================================
+     ID     Priority                                 Summary
+=========== ======== =====================================================================================
+`Issue 92`_ Medium   New Keyword to retrieve items from Tree Node Popup Menu
+`Issue 94`_ Medium   Tree Node Popup Menu Item Should Be Enabled/Disabled keywords problem
+=========== ======== =====================================================================================
+
+.. _Issue 92: https://github.com/robotframework/SwingLibrary/issues/92
+.. _Issue 94: https://github.com/robotframework/SwingLibrary/issues/94
+
 SwingLibrary 1.9.6
 ==================
 
