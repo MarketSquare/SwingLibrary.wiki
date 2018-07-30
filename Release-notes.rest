@@ -10,6 +10,27 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.9.8
+==================
+
+SwingLibrary 1.9.8 adds some small fixes and enhancements.
+
+============ ======== =====================================================================================
+     ID      Priority                                 Summary
+============ ======== =====================================================================================
+`Issue 63`_   Medium  Added possibility to use JLayer as a context
+`Issue 97`_   Medium  Send Keyboard Event does not work properly
+`Issue 102`_  Medium  Find a label using its text
+`Issue 103`_  Medium  Add support for complex objects in Get List Values
+`Issue 110`_  Medium  Enhance keyword documentation
+============ ======== =====================================================================================
+
+.. _Issue 63:  https://github.com/robotframework/SwingLibrary/issues/63
+.. _Issue 97:  https://github.com/robotframework/SwingLibrary/issues/97
+.. _Issue 102:  https://github.com/robotframework/SwingLibrary/issues/102
+.. _Issue 103:  https://github.com/robotframework/SwingLibrary/issues/103
+.. _Issue 110:  https://github.com/robotframework/SwingLibrary/issues/110
+
 SwingLibrary 1.9.7
 ==================
 
