@@ -10,6 +10,28 @@ The distributions are available from the `download page`__ or through the Maven 
 
 __ http://code.google.com/p/robotframework-swinglibrary/downloads/list
 
+SwingLibrary 1.9.9
+==================
+
+SwingLibrary 1.9.9 adds some small fixes and enhancements.
+
+============ ======== =====================================================================================
+     ID      Priority                                 Summary
+============ ======== =====================================================================================
+`Issue 118`_   Medium  Add `Select From List Item Popup Menu` keyword
+`Issue 121`_   Medium  Added `Set Window Size` and `Get Window Size` keywords
+`Issue 47`_  Medium  Tree node popup menu keywords can pick up wrong menu
+`Issue 44`_  Medium  `Tree Node Popup Menu Item Should Be {Enabled | Disabled}` fails if screen is locked
+`Issue 34`_  Medium  Select a Tab with a Regular Expression
+`Issue 34`_  Medium  Select a Tab with a Regular Expression
+============ ======== =====================================================================================
+
+.. _Issue 118:  https://github.com/robotframework/SwingLibrary/issues/118
+.. _Issue 121:  https://github.com/robotframework/SwingLibrary/issues/121
+.. _Issue 47:  https://github.com/robotframework/SwingLibrary/issues/47
+.. _Issue 44:  https://github.com/robotframework/SwingLibrary/issues/44
+.. _Issue 34:  https://github.com/robotframework/SwingLibrary/issues/34
+
 SwingLibrary 1.9.8
 ==================
 
